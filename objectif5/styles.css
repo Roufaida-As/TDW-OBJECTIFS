@@ -1,0 +1,200 @@
+.premiere_ligne {
+  background-color: lightgray;
+}
+
+.premiere_colonne {
+  background-color: lightgray;
+}
+
+table {
+  border-style: dotted;
+}
+
+table td {
+    padding: 10px;
+    justify-content: center;
+
+}
+tr:nth-child(2n) {
+  background-color: red;
+}
+
+tr:nth-child(2n+1):not(.premiere_ligne) {
+  background-color: rgb(194, 61, 61);
+}
+
+h1 {
+  font-size: 20pt;
+  font-weight: bold;
+  font-style: italic;
+  font-family: fantasy;
+  padding-top: 30px;
+}
+
+nav {
+  display: flex;
+  /* used flex to center the nav content */
+  justify-content: center;
+  /* for centering the big ul*/
+  position: sticky;
+  /* to make it sticky */
+  top: 0;
+  /* stick to the top */
+  z-index: 1000;
+  /* make sure it stays on top of other content */
+}
+
+nav ul {
+  display: flex;
+  /* used flex to make the list horizontal */
+  flex-direction: row;
+  /* this a by default but just to be sure */
+  list-style: none;
+  /* removed the bullet points */
+  padding: 0;
+  /* I set padding and margin to 0 because a sub list was creating a space */
+  margin: 0;
+}
+
+nav>ul>li {
+  position: relative;
+  /* enables absolute positioning of child elements (dropdowns) */
+  padding: 10px;
+  /* creates internal spacing within each menu item for better clickable area */
+}
+
+nav ul ul {
+  display: none;
+  /* hide sub-menus by default */
+  position: absolute;
+  /* position relative to the parent li */
+  top: 100%;
+  /* position directly below the parent li */
+  left: 0;
+  /* align to the left of the parent li */
+}
+
+nav ul li:hover>ul {
+  display: block;
+  /* show the sub-menu on hover */
+}
+
+nav a {
+  text-decoration: none;
+  /* remove underline from links */
+  color: black;
+  /* set link color */
+}
+
+nav>ul>li:hover {
+  background-color: #ebcfcf;
+  /* change background color on hover */
+}
+
+
+.slides-container {
+  width: 100%;
+  height: 70vh;
+  background-color: #000;
+}
+
+.slides {
+  display: flex;
+  animation: slideshow 30s linear infinite;
+  height: 100%;
+  margin: 0% 5%;
+  gap: 2vw;
+}
+
+.slides:hover {
+  animation-play-state: paused;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  display: flex;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes slideshow {
+  0% {
+    transform: translateX(0);
+  }
+
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+
+
+.form-container {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+.form-container h3 {
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.form-group button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.form-group button:hover {
+  background-color: #45a049;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+  margin-bottom: 0;
+}
+.radio-group input {
+  width: auto;
+}

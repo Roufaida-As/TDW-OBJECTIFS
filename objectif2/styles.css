@@ -1,0 +1,25 @@
+.premiere_ligne {
+    background-color: lightgray;
+}
+
+.premiere_colonne {
+    background-color: lightgray;
+}
+
+table {
+    border-style: dotted;
+}
+
+tr:nth-child(2n) {
+    background-color: red;
+}
+
+tr:nth-child(2n+1):not(.premiere_ligne) {
+    background-color: rgb(194, 61, 61);
+}
+h1{
+    font-size: 20pt;
+    font-weight: bold;
+    font-style: italic;
+    font-family: fantasy;
+}

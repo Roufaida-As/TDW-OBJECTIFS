@@ -1,0 +1,65 @@
+.premiere_ligne {
+    background-color: lightgray;
+}
+
+.premiere_colonne {
+    background-color: lightgray;
+}
+
+table {
+    border-style: dotted;
+}
+
+tr:nth-child(2n) {
+    background-color: red;
+}
+
+tr:nth-child(2n+1):not(.premiere_ligne) {
+    background-color: rgb(194, 61, 61);
+}
+h1{
+    font-size: 20pt;
+    font-weight: bold;
+    font-style: italic;
+    font-family: fantasy;
+}
+
+nav {
+    display: flex; /* used flex to center the nav content */
+    justify-content: center; /* for centering the big ul*/
+    position: sticky; /* to make it sticky */
+    top: 0; /* stick to the top */
+}
+
+nav ul {
+    display: flex; /* used flex to make the list horizontal */
+    flex-direction: row; /* this a by default but just to be sure */
+    list-style: none; /* removed the bullet points */
+    padding: 0; /* I set padding and margin to 0 because a sub list was creating a space */
+    margin: 0;
+}
+
+nav > ul > li {
+    position: relative; /* enables absolute positioning of child elements (dropdowns) */
+    padding: 10px; /* creates internal spacing within each menu item for better clickable area */
+}
+
+nav ul ul {
+    display: none; /* hide sub-menus by default */
+    position: absolute; /* position relative to the parent li */
+    top: 100%; /* position directly below the parent li */
+    left: 0; /* align to the left of the parent li */
+}
+
+nav ul li:hover>ul {
+    display: block; /* show the sub-menu on hover */
+}
+
+nav a {
+    text-decoration: none; /* remove underline from links */
+    color: black; /* set link color */
+}
+
+nav > ul > li:hover {
+    background-color: #ebcfcf; /* change background color on hover */
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory Homepage</title>
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li>Teams
+                <ul>
+                    <li><a href="#">Team 1</a></li>
+                    <li><a href="#">Team 2</a></li>
+                    <li><a href="#">Team 3</a></li>
+                </ul>
+            </li>
+            <li>Publications
+                <ul>
+                    <li><a href="#">Journals</a></li>
+                    <li><a href="#">Conferences</a></li>
+                </ul>
+            </li>
+            <li>Partners
+                <ul>
+                    <li><a href="#">National</a></li>
+                    <li><a href="#">International</a></li>
+                    <li><a href="#">Industry</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1>Welcome to Our Research Laboratory</h1>
+
+
+    <div class="slides-container">
+        <div class="slides">
+            <div class="slide">
+                <img src="image1.jpg" alt="Image 1">
+            </div>
+            <div class="slide">
+                <img src="image2.jpg" alt="Image 2">
+            </div>
+            <div class="slide">
+                <img src="image3.jpg" alt="Image 3">
+            </div>
+            <div class="slide">
+                <img src="image4.jpg" alt="Image 4">
+            </div>
+            <div class="slide">
+                <img src="image1.jpg" alt="Image 1">
+            </div>
+        </div>
+    </div>
+
+    <h2>Laboratory Teams</h2>
+
+    
+    <div class="form-container">
+        <h3>Add Member</h3>
+        
+        <div class="form-group">
+            <label>Choose Option:</label>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="option" value="join" checked> Join Existing Team
+                </label>
+                <label>
+                    <input type="radio" name="option" value="new"> Create New Team
+                </label>
+            </div>
+        </div>
+
+        <form id="joinTeamForm" style="display: block;">
+            <div class="form-group">
+                <label for="selectTeam">Select Team:</label>
+                <select id="selectTeam" required>
+                    <option value="">-- Select a Team --</option>
+                    <option value="Team 1">Team 1</option>
+                    <option value="Team 2">Team 2</option>
+                    <option value="Team 3">Team 3</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="memberName">Member Name:</label>
+                <input type="text" id="memberName" required>
+            </div>
+            <div class="form-group">
+                <label for="memberStatus">Status:</label>
+                <select id="memberStatus" required>
+                    <option value="">-- Select Status --</option>
+                    <option value="Professor">Professor</option>
+                    <option value="MCA">MCA</option>
+                    <option value="MCB">MCB</option>
+                    <option value="PhD">PhD</option>
+                    <option value="MAA">MAA</option>
+                    <option value="MAB">MAB</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <button type="submit">Add Member</button>
+            </div>
+        </form>
+
+        <form id="newTeamForm" style="display: none;">
+            <div class="form-group">
+                <label for="newTeamName">New Team Name:</label>
+                <input type="text" id="newTeamName" required>
+            </div>
+            <div class="form-group">
+                <label for="newMemberName">First Member Name:</label>
+                <input type="text" id="newMemberName" required>
+            </div>
+            <div class="form-group">
+                <label for="newMemberStatus">First Member Status:</label>
+                <select id="newMemberStatus" required>
+                    <option value="">-- Select Status --</option>
+                    <option value="Professor">Professor</option>
+                    <option value="MCA">MCA</option>
+                    <option value="MCB">MCB</option>
+                    <option value="PhD">PhD</option>
+                    <option value="MAA">MAA</option>
+                    <option value="MAB">MAB</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <button type="submit">Create Team</button>
+            </div>
+        </form>
+    </div>
+
+    <table cellspacing="0" cellpadding="5">
+        <tr class="premiere_ligne">
+            <th class="premiere_colonne">Teams</th>
+            <th>Members</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td class="premiere_colonne" rowspan="5">Team 1</td>
+            <td>Member 1</td>
+            <td>Professor (Head of team)</td>
+        </tr>
+        <tr>
+            <td>Member 2</td>
+            <td>MCA</td>
+        </tr>
+        <tr>
+            <td>Member 3</td>
+            <td>MCB</td>
+        </tr>
+        <tr>
+            <td>Member 4</td>
+            <td>PhD</td>
+        </tr>
+        <tr>
+            <td>Member 5</td>
+            <td>PhD</td>
+        </tr>
+
+        <tr>
+            <td class="premiere_colonne" rowspan="5">Team 2</td>
+            <td>Member 1</td>
+            <td>MCA (Head of team)</td>
+        </tr>
+        <tr>
+            <td>Member 2</td>
+            <td>Professor</td>
+        </tr>
+        <tr>
+            <td>Member 3</td>
+            <td>MCB</td>
+        </tr>
+        <tr>
+            <td>Member 4</td>
+            <td>MCB</td>
+        </tr>
+        <tr>
+            <td>Member 5</td>
+            <td>MAA</td>
+        </tr>
+
+        <tr>
+            <td class="premiere_colonne" rowspan="4">Team 3</td>
+            <td>Member 1</td>
+            <td>Professor (Head of team)</td>
+        </tr>
+        <tr>
+            <td>Member 2</td>
+            <td>MCA</td>
+        </tr>
+        <tr>
+            <td>Member 3</td>
+            <td>MCB</td>
+        </tr>
+        <tr>
+            <td>Member 4</td>
+            <td>MAB</td>
+        </tr>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <h2>Video d'un jeux que j'ai fait</h2>
+    <video width="100%" controls>
+        <source src="Enregistrement de l'écran 2025-10-05 192757.mp4" type="video/mp4">
+    </video>
+
+    <p>Contact us: <a href="mailto:mr_asbar@esi.dz">mr_asbar@esi.dz</a></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
